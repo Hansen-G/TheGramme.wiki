@@ -49,7 +49,7 @@ You can visit our project at [TheGram](https://github.com/Hansen-G/TheGram)
 -   Likes - Partial Crud (Create, Read, Delete)
 -   Following & Photo feed - Partial Crud (Create, Read, Update)
 
-# Database Schema
+# [Database Schema](https://github.com/Hansen-G/TheGramme/wiki/Database-Schema-Image-with-Relationships)
 
 
 # [User Stories](https://github.com/Hansen-G/TheGramme/wiki/User-Stories)
