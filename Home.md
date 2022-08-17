@@ -6,40 +6,38 @@ You can visit our project at [TheGram](https://github.com/Hansen-G/TheGram)
 
 
 
-
-
  * [JavaScript](https://www.javascript.com/)
- 
- [<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" style="pointer-events: none; display: inline-block; max-width: 50px;" target="_blank" />](https://www.javascript.com/)
+
+[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="50" height="50" />](https://www.javascript.com/)
  
  * CSS
  
- [<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" style='max-width: 50px;' target="_blank" />](#)
+ [<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="50" height="50" />](#)
 
  * [React](https://reactjs.org/)
  
- [<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" style='max-width: 50px;' target="_blank" />](https://reactjs.org/)
+ [<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="50" height="50" />](https://reactjs.org/)
 
  * [Redux](https://redux.js.org/)
  
- [<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" style='max-width: 50px;' target="_blank" />](https://redux.js.org/)
+ [<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" width="50" height="50" />](https://redux.js.org/)
 
  * [Flask](https://flask.palletsprojects.com/en/2.2.x/)
 
-[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" style='max-width: 50px;' target="_blank" />](https://flask.palletsprojects.com/en/2.2.x/)
+[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" width="50" height="50" />](https://flask.palletsprojects.com/en/2.2.x/)
 
  * [Python](https://www.python.org/)
 
-[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" style='max-width: 50px;' target="_blank" 
+[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="50" height="50" 
 />](https://www.python.org/)
 
  * [SQLAlchemy](https://www.sqlalchemy.org/)
 
-[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlalchemy/sqlalchemy-original.svg" style='max-width: 50px;' target="_blank"  />](https://www.sqlalchemy.org/)
+[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlalchemy/sqlalchemy-original.svg" width="50" height="50" />](https://www.sqlalchemy.org/)
  
 * HTML
 
-[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" style='max-width: 50px;' target="_blank" />](#)
+[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="50" height="50" />](#)
 
 
 
