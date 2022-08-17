@@ -52,6 +52,7 @@ You can visit our project at [TheGram](https://github.com/Hansen-G/TheGram)
 # Database Schema
 
 
-# User Stories
+# [User Stories](https://github.com/Hansen-G/TheGramme/wiki/User-Stories)
+Visit User Stories to see detailed information
 
 
