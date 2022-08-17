@@ -13,7 +13,7 @@ You can visit our project at [TheGram](https://github.com/Hansen-G/TheGram)
  - HTML
  - CSS
 
-# Feature List
+# [Feature List](https://github.com/Hansen-G/TheGramme/wiki/Feature-List)
 
 -   Images - Full CRUD (Create, Read, Update, and Delete)
 -   Commenting on Images - Full CRUD (Create, Read, Update, and Delete)
