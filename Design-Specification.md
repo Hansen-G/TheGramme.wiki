@@ -1,5 +1,20 @@
-# Logo
+# Color list
+- fds-blue-05: #ECF3FF;
+- fds-blue-30: #AAC9FF;
+- fds-blue-40: #77A7FF;
+- fds-blue-60: #1877F2;
+- fds-blue-70: #2851A3;
+- fds-blue-80: #1D3C78;
+- fds-red-55: #FA383E;
+- Gray: #C7C7C7
 
+
+# Font 
+- font-family-system: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+
+# Logo
+![image](https://res.cloudinary.com/hansenguo/image/upload/v1660797980/Logo_wd9cp7.png)
 1. Text: TheGramme
 2. Font:  Silkscreen
 3. Font link: https://fonts.google.com/specimen/Silkscreen
