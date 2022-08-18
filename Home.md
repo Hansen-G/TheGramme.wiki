@@ -2,7 +2,7 @@
 
 Hi! we are (group members) and this is our **FullStack** single page application TheGram that is inspired by Instagram.
 
-You can visit our project at [TheGram](https://github.com/Hansen-G/TheGram)
+You can visit our project at [TheGramme](https://github.com/Hansen-G/TheGram)
 
 # Technologies Used
 
