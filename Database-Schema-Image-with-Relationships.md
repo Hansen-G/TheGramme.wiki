@@ -14,7 +14,7 @@ column name | data type | details
 id | integer | not null, primary key
 username | string(100) | not null, unique
 name | string(64) | not null
-email | string | not null , unique
+email | string(64) | not null , unique
 hashedPassword | string | not null
 profile_img | string(250) | nullable
 website | string(250) | nullable
