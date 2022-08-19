@@ -13,14 +13,14 @@ column name | data type | details
 -- | -- | --
 id | integer | not null, primary key
 username | string(100) | not null, unique
-name | varchar(64) | not null
+name | string(64) | not null
 email | email | not null , unique
 hashedPassword | string | not null
-profile_img | varchar(250) | nullable
-website | varchar(250) | nullable
-bio | vrchar(150) | nullable
+profile_img | string(250) | nullable
+website | string(250) | nullable
+bio | string(150) | nullable
 phone_number | integer | nullable
-gender | varchar(50) | nullable
+gender | string(50) | nullable
 public | boolean | not null
 createdAt | datetime | not null
 updatedAt | datetime | not null
@@ -30,11 +30,11 @@ column name | data type | details
 -- | -- | --
 id | integer | not null, primary key
 user_id | integer | not null
-url | varchar(250) | not null
-description | varchar(2200) | not null
-alt_description | varchar(2200) | nullable
+url | string(250) | not null
+description | string(2200) | not null
+alt_description | string(2200) | nullable
 show_stats | boolean | not null
-location | varchar(250) | nullable
+location | string(250) | nullable
 created_at | datetime | not null
 updated_at | datetime | not null
 
@@ -67,7 +67,7 @@ column name | data type | details
 id | integer | not null, primary key
 image_id | integer | not null, foreign key
 user_id | integer | not null, foreign key
-comment | varchar(1000) | not null
+comment | string(1000) | not null
 created_at | timestamp | not null
 updated_at | timestamp | not null
 
