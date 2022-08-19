@@ -18,7 +18,7 @@ email | email | not null , unique
 hashedPassword | string | not null
 profile_img | varchar(250) | nullable
 website | varchar(250) | nullable
-bio | vrchar(150) | null
+bio | vrchar(150) | nullable
 phone_number | integer | nullable
 gender | varchar(50) | nullable
 public | boolean | not null
