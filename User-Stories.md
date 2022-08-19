@@ -64,14 +64,14 @@ So I can share my experiences with other users
 ### As a logged in or logged out user
 * I want to be able to view a profile and its associated posts
 
-### When I’m on the ‘/<str:username>’ page
+### When I’m on the ‘/<<str:username>>’ page
 * I can view a users profile and all of their posts 
 So that I can read and interact with friends or pages I am interested in
 
 ### As a logged in user
 * I want to be able to view a specific post
 
-### When I’m on '/post/<int:image_id>' page
+### When I’m on '/post/<<int:image_id>>' page
 * I can view the post 
 So that I can see a more detailed look at a post that intrigued me
 
@@ -80,7 +80,7 @@ So that I can see a more detailed look at a post that intrigued me
 ### As a logged in user
 * I want to be able to edit my post
 
-### When I’m on the '/post/<int:image_id>' page
+### When I’m on the '/post/<<int:image_id>>' page
 * I can change my post image and caption
 So that I can fix any mistakes or just edit a post if I change my mind about it
 
@@ -89,7 +89,7 @@ So that I can fix any mistakes or just edit a post if I change my mind about it
 ### As a logged in user
 * I want to be able to delete my post
 
-### When I’m on the ‘/post/<int:image_id>’ page
+### When I’m on the ‘/post/<<int:image_id>>’ page
 * I can delete a post I have made
 So that I don’Ït have to keep a post on my profile that I do not want
 
@@ -99,7 +99,7 @@ So that I don’Ït have to keep a post on my profile that I do not want
 
 ### As a logged in user
 * I want to be able to add a comment to a post
-### When I’m on the ‘/post/<int:image_id>’ or '/' page
+### When I’m on the ‘/post/<<int:image_id>>’ or '/' page
 * I can fill in the add comment field and click the submit button
 So that I can share my opinion about a post or respond to comments
 
@@ -108,7 +108,7 @@ So that I can share my opinion about a post or respond to comments
 ### As a logged in or logged out user
 * I want to be able to view a specific posts comments
 
-### When I’m on the ‘/post/<int:image_id>’ or '/' page
+### When I’m on the ‘/post/<<int:image_id>>’ or '/' page
 * I can view the post and its comments 
 So that I can see what people are saying about the post
 
@@ -117,7 +117,7 @@ So that I can see what people are saying about the post
 ### As a logged in user
 * I want to be able to edit my comment
 
-### When I’m on the ‘/post/<int:image_id>’ page
+### When I’m on the ‘/post/<<int:image_id>>’ page
 * I can click the edit button to change the contents of my comment
 So I can fix any mistakes or change a comment I changed my mind about
 
@@ -125,7 +125,7 @@ So I can fix any mistakes or change a comment I changed my mind about
 
 ### As a logged in user
 * I want to be able to delete my comment
-### When I’m on the ‘/post/<int:image_id>’ page
+### When I’m on the ‘/post/<<int:image_id>>’ page
 * I can click the delete button on the comment
 So I can delete a comment I don’t like anymore or changed my mind about
 
@@ -136,7 +136,7 @@ So I can delete a comment I don’t like anymore or changed my mind about
 ### As a logged in user
 * I want to be able to like a post
 
-### When I’m on the ‘/’ or ‘/post/<int:image_id>’ page
+### When I’m on the ‘/’ or ‘/post/<<int:image_id>>’ page
 * I can click the heart icon on a post
 So I can show that I enjoyed a post or give support
 
@@ -145,7 +145,7 @@ So I can show that I enjoyed a post or give support
 ### As a logged in or logged out user
 * I want to be able to view a specific posts likes
 
-### When I’m on the ‘/’ or ‘/post/<int:image_id>’ page
+### When I’m on the ‘/’ or ‘/post/<<int:image_id>>’ page
 * I can click the number of likes on a post to see a modal with all users who liked it
 So I can see who enjoyed the post
 
@@ -153,7 +153,7 @@ So I can see who enjoyed the post
 
 ### As a logged in user
 * I want to be able to ‘unlike’ a post
-### When I’m on the ‘/’ or ‘/post/<int:image_id>’ page
+### When I’m on the ‘/’ or ‘/post/<<int:image_id>>’ page
 * I can click the ‘heart’ icon on a post I already liked
 So that I can stop liking a post I don’t enjoy anymore or remove an accidental like
 
