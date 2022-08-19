@@ -13,7 +13,7 @@ column name | data type | details
 -- | -- | --
 id | integer | not null, primary key
 username | string(100) | not null, unique
-name | varchar(255) | not null
+name | varchar(64) | not null
 email | email | not null , unique
 hashedPassword | string | not null
 profile_img | varchar(250) | nullable
