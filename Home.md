@@ -58,8 +58,4 @@ You can visit our project at [TheGramme](https://github.com/Hansen-G/TheGram)
 # [User Stories](https://github.com/Hansen-G/TheGramme/wiki/User-Stories)
 Visit User Stories to see detailed information
 
-# Network
-![image](https://user-images.githubusercontent.com/77709211/186953521-5e128862-0968-4da5-aea1-d29efbaf83dc.png)
-
-
 
