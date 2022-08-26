@@ -1,8 +1,8 @@
 ![image](https://res.cloudinary.com/hansenguo/image/upload/v1660797980/Logo_wd9cp7.png)
 
-Hi! we are (group members) and this is our **FullStack** single page application TheGram that is inspired by Instagram.
+Hi! we are (group members) and this is our **FullStack** single page application TheGram that is inspired by Instagram. 
 
-You can visit our project at [TheGramme](https://github.com/Hansen-G/TheGram)
+You can visit our site at [TheGramme (https://the-gramme.herokuapp.com/)](https://the-gramme.herokuapp.com/). You can also visit our project at [TheGramme](https://github.com/Hansen-G/TheGram).
 
 # Technologies Used
 
