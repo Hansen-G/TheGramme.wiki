@@ -58,4 +58,6 @@ You can visit our site at [TheGramme (https://the-gramme.herokuapp.com/)](https:
 # [User Stories](https://github.com/Hansen-G/TheGramme/wiki/User-Stories)
 Visit User Stories to see detailed information
 
+# [API documation](https://github.com/Hansen-G/TheGramme/wiki/API-Documentation)
+
 
