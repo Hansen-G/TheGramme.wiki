@@ -1,4 +1,4 @@
-![image](https://res.cloudinary.com/hansenguo/image/upload/v1660797980/Logo_wd9cp7.png)
+![image](https://res.cloudinary.com/hansenguo/image/upload/v1661536371/TheGramme/logo1_oxkgrb.png)
 
 Hi! we are (group members) and this is our **FullStack** single page application TheGram that is inspired by Instagram. 
 
